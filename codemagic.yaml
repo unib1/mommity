@@ -1,0 +1,66 @@
+# Codemagic CI/CD for Mommity Flutter app
+# https://docs.codemagic.io/flutter/flutter-projects/
+
+workflows:
+  mommity-android:
+    name: Mommity Android
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      groups:
+        - play_store_credentials  # Add your Play Store credentials in Codemagic UI
+      vars:
+        PACKAGE_NAME: "com.mommity.app"  # Update to your package name
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Run tests
+        script: flutter test
+      - name: Build Android App Bundle
+        script: flutter build appbundle --release
+    artifacts:
+      - build/**/outputs/**/*.aab
+    publishing:
+      google_play:
+        credentials: $PLAY_STORE_CREDENTIALS
+        track: internal
+
+  mommity-ios:
+    name: Mommity iOS
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      flutter: stable
+      ios_signing:
+        distribution_type: development  # or app_store, ad_hoc
+      groups:
+        - apple_credentials  # Add your Apple credentials in Codemagic UI
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Run tests
+        script: flutter test
+      - name: Build iOS
+        script: flutter build ipa --release
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        api_key: $APP_STORE_CONNECT_PRIVATE_KEY
+        key_id: $APP_STORE_CONNECT_KEY_ID
+        issuer_id: $APP_STORE_CONNECT_ISSUER_ID
+
+  mommity-android-simple:
+    name: Mommity Android (APK)
+    max_build_duration: 45
+    instance_type: linux_x2
+    environment:
+      flutter: stable
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build APK
+        script: flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk

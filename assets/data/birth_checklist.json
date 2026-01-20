@@ -1,0 +1,200 @@
+{
+  "checklist": [
+    {
+      "id": "documents",
+      "category": "Documents & Cards",
+      "items": [
+        {
+          "id": "anc_card",
+          "title": "ANC/Prenatal Card",
+          "description": "Your complete pregnancy health record"
+        },
+        {
+          "id": "id_documents",
+          "title": "Identification Documents",
+          "description": "National ID, passport, or birth certificate"
+        },
+        {
+          "id": "insurance",
+          "title": "Insurance/Payment Information",
+          "description": "Health insurance card or payment plan details"
+        },
+        {
+          "id": "birth_plan",
+          "title": "Birth Plan (Optional)",
+          "description": "Your preferences for labor and delivery"
+        }
+      ]
+    },
+    {
+      "id": "hospital_supplies",
+      "category": "Hospital Supplies",
+      "items": [
+        {
+          "id": "transport_plan",
+          "title": "Transport Plan",
+          "description": "Arranged reliable transport to hospital"
+        },
+        {
+          "id": "emergency_funds",
+          "title": "Emergency Funds",
+          "description": "Money for unexpected costs"
+        },
+        {
+          "id": "phone_charger",
+          "title": "Phone & Charger",
+          "description": "To stay connected with family"
+        },
+        {
+          "id": "hospital_supplies",
+          "title": "Hospital Supplies",
+          "description": "Gloves, pad sheets, gauze (as recommended by facility)"
+        }
+      ]
+    },
+    {
+      "id": "personal_items",
+      "category": "Personal Items for Mom",
+      "items": [
+        {
+          "id": "nightgowns",
+          "title": "Comfortable Nightgowns (2-3)",
+          "description": "Front-opening for easy breastfeeding"
+        },
+        {
+          "id": "underwear",
+          "title": "Underwear & Nursing Bras",
+          "description": "Old underwear you don't mind discarding"
+        },
+        {
+          "id": "maternity_pads",
+          "title": "Maternity/Sanitary Pads",
+          "description": "Heavy flow pads for postpartum bleeding"
+        },
+        {
+          "id": "toiletries",
+          "title": "Toiletries",
+          "description": "Toothbrush, toothpaste, soap, shampoo"
+        },
+        {
+          "id": "towels",
+          "title": "Towels (2)",
+          "description": "Bath and face towels"
+        },
+        {
+          "id": "slippers",
+          "title": "Slippers & Socks",
+          "description": "Comfortable, non-slip footwear"
+        },
+        {
+          "id": "going_home_outfit",
+          "title": "Going Home Outfit",
+          "description": "Comfortable clothes for discharge day"
+        }
+      ]
+    },
+    {
+      "id": "baby_items",
+      "category": "Baby Essentials",
+      "items": [
+        {
+          "id": "baby_clothes",
+          "title": "Baby Clothes (4-6 sets)",
+          "description": "Onesies, sleepers in newborn & 0-3 month sizes"
+        },
+        {
+          "id": "diapers",
+          "title": "Diapers & Wipes",
+          "description": "Newborn size diapers and baby wipes"
+        },
+        {
+          "id": "receiving_blankets",
+          "title": "Receiving Blankets (3-4)",
+          "description": "For swaddling and warmth"
+        },
+        {
+          "id": "baby_hat_mittens",
+          "title": "Baby Hat & Mittens",
+          "description": "To keep baby warm and prevent scratching"
+        },
+        {
+          "id": "baby_socks",
+          "title": "Baby Socks (3-4 pairs)",
+          "description": "To keep tiny feet warm"
+        },
+        {
+          "id": "going_home_outfit_baby",
+          "title": "Going Home Outfit for Baby",
+          "description": "Special outfit for discharge day"
+        }
+      ]
+    },
+    {
+      "id": "home_preparation",
+      "category": "Home Preparation",
+      "items": [
+        {
+          "id": "sleeping_area",
+          "title": "Baby Sleeping Area",
+          "description": "Safe crib/bassinet with firm mattress"
+        },
+        {
+          "id": "feeding_supplies",
+          "title": "Feeding Supplies",
+          "description": "Bottles, formula (if needed), breast pump"
+        },
+        {
+          "id": "bathing_supplies",
+          "title": "Baby Bathing Supplies",
+          "description": "Baby tub, gentle soap, soft towels"
+        },
+        {
+          "id": "cleaning_supplies",
+          "title": "Cleaning & Care Supplies",
+          "description": "Cotton balls, petroleum jelly, baby lotion"
+        },
+        {
+          "id": "prepared_meals",
+          "title": "Prepared Meals",
+          "description": "Frozen meals or meal planning for postpartum"
+        },
+        {
+          "id": "help_arranged",
+          "title": "Postpartum Help Arranged",
+          "description": "Family/friend support for first weeks"
+        }
+      ]
+    },
+    {
+      "id": "emergency_contacts",
+      "category": "Emergency Preparedness",
+      "items": [
+        {
+          "id": "hospital_route",
+          "title": "Know Route to Hospital",
+          "description": "Practiced route and have alternative"
+        },
+        {
+          "id": "emergency_numbers",
+          "title": "Emergency Numbers Saved",
+          "description": "Doctor, hospital, ambulance, family"
+        },
+        {
+          "id": "backup_transport",
+          "title": "Backup Transportation",
+          "description": "Neighbor/relative who can drive if needed"
+        },
+        {
+          "id": "pediatrician",
+          "title": "Pediatrician Selected",
+          "description": "Doctor for baby's checkups arranged"
+        },
+        {
+          "id": "blood_donor",
+          "title": "Blood Donor Identified",
+          "description": "Know your blood type and potential donors"
+        }
+      ]
+    }
+  ]
+}

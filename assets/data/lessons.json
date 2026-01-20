@@ -1,0 +1,278 @@
+{
+  "lessons": [
+    {
+      "id": "nutrition_basics",
+      "title": "Nutrition During Pregnancy",
+      "category": "Nutrition",
+      "iconName": "restaurant",
+      "estimatedReadTime": 8,
+      "content": "Good nutrition is essential for a healthy pregnancy. Your body needs extra nutrients to support your baby's growth and development.\n\n**Key Nutrients:**\n- **Folic Acid**: Helps prevent neural tube defects. Found in leafy greens, fortified cereals, and beans.\n- **Iron**: Supports increased blood volume. Found in lean meat, spinach, and lentils.\n- **Calcium**: Builds strong bones and teeth. Found in dairy products, sardines, and fortified plant milks.\n- **Protein**: Essential for tissue growth. Found in eggs, fish, poultry, and legumes.\n\n**Healthy Eating Tips:**\n1. Eat small, frequent meals to manage nausea\n2. Stay hydrated with 8-10 glasses of water daily\n3. Choose whole grains over refined grains\n4. Include colorful fruits and vegetables\n5. Avoid raw or undercooked foods",
+      "funFact": "Your baby's taste buds develop around week 13-15, and they can taste what you eat through the amniotic fluid!",
+      "quiz": [
+        {
+          "question": "Which nutrient helps prevent neural tube defects?",
+          "options": ["Vitamin C", "Folic Acid", "Vitamin D", "Calcium"],
+          "correctAnswerIndex": 1,
+          "explanation": "Folic acid is crucial in early pregnancy to help prevent neural tube defects like spina bifida."
+        },
+        {
+          "question": "How many glasses of water should you drink daily during pregnancy?",
+          "options": ["4-6 glasses", "6-8 glasses", "8-10 glasses", "10-12 glasses"],
+          "correctAnswerIndex": 2,
+          "explanation": "Staying well-hydrated with 8-10 glasses of water daily helps support increased blood volume and amniotic fluid."
+        }
+      ]
+    },
+    {
+      "id": "danger_signs",
+      "title": "Recognizing Danger Signs",
+      "category": "Danger Signs",
+      "iconName": "warning",
+      "estimatedReadTime": 10,
+      "content": "Knowing the warning signs that require immediate medical attention can save lives. Trust your instincts - if something feels wrong, seek help.\n\n**Immediate Medical Attention Required:**\n\n**Severe Symptoms:**\n- Severe abdominal pain\n- Heavy vaginal bleeding (soaking a pad in an hour)\n- Severe headache with vision changes\n- High fever (above 38°C/100.4°F)\n- Sudden swelling of face, hands, or feet\n- Absence of fetal movement for 12+ hours (after 20 weeks)\n\n**Moderate Symptoms (Call Your Doctor):**\n- Persistent vomiting\n- Burning sensation when urinating\n- Continuous lower back pain\n- Regular contractions before 37 weeks\n- Unusual vaginal discharge\n- Dizziness or fainting\n\n**What to Do:**\n1. Call your emergency contact immediately\n2. Don't wait to see if symptoms improve\n3. Have someone drive you to the hospital\n4. Bring your ANC card if you have one",
+      "funFact": "Your intuition during pregnancy is backed by science - mothers often detect subtle changes in their baby's movements before medical equipment can!",
+      "quiz": [
+        {
+          "question": "When should you seek immediate medical attention?",
+          "options": [
+            "Mild morning sickness",
+            "Heavy bleeding soaking a pad in an hour",
+            "Slight swelling in ankles",
+            "Occasional headache"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Heavy bleeding is a serious warning sign requiring immediate medical attention."
+        },
+        {
+          "question": "After 20 weeks, when should you be concerned about fetal movement?",
+          "options": [
+            "No movement for 2 hours",
+            "No movement for 6 hours",
+            "No movement for 12 hours",
+            "Reduced but present movement"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "After 20 weeks, absence of fetal movement for 12+ hours requires immediate medical evaluation."
+        }
+      ]
+    },
+    {
+      "id": "exercise_safety",
+      "title": "Safe Exercise During Pregnancy",
+      "category": "Exercise",
+      "iconName": "fitness_center",
+      "estimatedReadTime": 7,
+      "content": "Regular physical activity during pregnancy offers many benefits including improved mood, better sleep, and easier labor.\n\n**Benefits of Exercise:**\n- Reduces back pain and discomfort\n- Improves energy levels\n- Helps control weight gain\n- Prepares body for labor\n- Reduces risk of gestational diabetes\n- Improves mood and reduces stress\n\n**Safe Exercises:**\n1. **Walking**: Best overall exercise, safe throughout pregnancy\n2. **Swimming**: Low-impact, supports body weight\n3. **Prenatal Yoga**: Improves flexibility and breathing\n4. **Pelvic Floor Exercises**: Prepares for delivery\n5. **Light Strength Training**: Maintains muscle tone\n\n**Safety Guidelines:**\n- Avoid exercises lying flat on your back after first trimester\n- Don't exercise in hot, humid weather\n- Stop if you feel dizzy, short of breath, or have pain\n- Avoid contact sports and activities with fall risk\n- Stay hydrated\n- Listen to your body",
+      "funFact": "Exercise during pregnancy can lead to smarter babies! Studies show babies of active mothers have better brain development.",
+      "quiz": [
+        {
+          "question": "What is the safest exercise throughout pregnancy?",
+          "options": ["Running", "Walking", "Weightlifting", "Basketball"],
+          "correctAnswerIndex": 1,
+          "explanation": "Walking is considered the safest and most accessible exercise throughout pregnancy."
+        },
+        {
+          "question": "When should you stop exercising?",
+          "options": [
+            "When you start sweating",
+            "After 30 minutes",
+            "If you feel dizzy or have pain",
+            "In the third trimester"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Stop immediately if you experience dizziness, pain, or shortness of breath."
+        }
+      ]
+    },
+    {
+      "id": "minor_ailments",
+      "title": "Managing Minor Pregnancy Ailments",
+      "category": "Minor Ailments",
+      "iconName": "healing",
+      "estimatedReadTime": 9,
+      "content": "Many women experience minor discomforts during pregnancy. Here are safe ways to manage common issues.\n\n**Morning Sickness:**\n- Eat small, frequent meals\n- Keep crackers by your bedside\n- Try ginger tea or peppermint\n- Avoid strong smells\n- Get plenty of rest\n\n**Heartburn:**\n- Eat smaller portions\n- Avoid spicy and fatty foods\n- Don't lie down right after eating\n- Sleep with head elevated\n- Drink milk or eat yogurt\n\n**Back Pain:**\n- Practice good posture\n- Wear supportive shoes\n- Use pregnancy pillow when sleeping\n- Apply warm (not hot) compress\n- Try prenatal massage\n\n**Constipation:**\n- Drink plenty of water\n- Eat high-fiber foods\n- Exercise regularly\n- Respond to the urge promptly\n- Avoid iron supplements on empty stomach\n\n**Swollen Feet:**\n- Elevate feet when possible\n- Avoid standing for long periods\n- Wear comfortable shoes\n- Stay hydrated\n- Reduce salt intake",
+      "funFact": "Your sense of smell is heightened during pregnancy due to increased estrogen, which is why certain odors can trigger nausea!",
+      "quiz": [
+        {
+          "question": "What helps manage morning sickness?",
+          "options": [
+            "Large meals",
+            "Spicy foods",
+            "Small, frequent meals",
+            "Skipping breakfast"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Small, frequent meals help keep blood sugar stable and reduce nausea."
+        },
+        {
+          "question": "How can you reduce heartburn?",
+          "options": [
+            "Lie down after eating",
+            "Eat large meals",
+            "Sleep with head elevated",
+            "Drink carbonated beverages"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Elevating your head while sleeping helps prevent stomach acid from rising."
+        }
+      ]
+    },
+    {
+      "id": "birth_preparedness",
+      "title": "Preparing for Birth",
+      "category": "Birth Preparedness",
+      "iconName": "child_care",
+      "estimatedReadTime": 12,
+      "content": "Proper preparation can help reduce anxiety and ensure you're ready when labor begins.\n\n**Hospital Bag Essentials:**\n\n**For You:**\n- ANC card and ID documents\n- Comfortable nightgowns (2-3)\n- Underwear and nursing bras\n- Toiletries and towels\n- Slippers and socks\n- Phone charger\n- Snacks\n\n**For Baby:**\n- Onesies and sleepers (3-4)\n- Diapers and wipes\n- Receiving blankets (2-3)\n- Baby hat and mittens\n- Car seat (if applicable)\n\n**For Labor:**\n- Massage oil\n- Music player\n- Focal point photo\n- Lip balm\n- Hair ties\n\n**Birth Plan Considerations:**\n1. Pain management preferences\n2. Labor positions\n3. Who you want present\n4. Immediate postpartum wishes\n5. Feeding preferences\n\n**Know Your Route:**\n- Map route to hospital\n- Have backup transportation\n- Save emergency numbers\n- Know admission process",
+      "funFact": "Babies born between 39-40 weeks have the best outcomes. Letting labor start naturally when possible is ideal!",
+      "quiz": [
+        {
+          "question": "What is the most important document to bring to the hospital?",
+          "options": [
+            "Birth plan",
+            "ANC card and ID",
+            "Insurance card",
+            "Phone"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Your ANC card contains your complete pregnancy history and is essential for proper care."
+        },
+        {
+          "question": "When should your hospital bag be ready?",
+          "options": [
+            "When labor starts",
+            "At 40 weeks",
+            "By 36 weeks",
+            "In early pregnancy"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Your bag should be ready by 36 weeks in case of early labor."
+        }
+      ]
+    },
+    {
+      "id": "echography_importance",
+      "title": "Why Echography (Ultrasound) Matters",
+      "category": "Echography",
+      "iconName": "monitor_heart",
+      "estimatedReadTime": 6,
+      "content": "Ultrasound scans are a safe, non-invasive way to monitor your baby's development and your pregnancy health.\n\n**Why Ultrasounds Are Done:**\n- **Dating scan** (around 8–14 weeks): Confirms due date and checks heartbeat\n- **Anomaly scan** (18–22 weeks): Checks baby's anatomy and growth\n- **Growth scans** (if needed): Monitor baby's size and amniotic fluid\n\n**What You'll See:**\n- Your baby's heartbeat\n- Baby's position and movements\n- Number of babies\n- Placenta position\n- Estimated due date\n\n**Preparation:**\n- Drink water before; a full bladder can help image quality in early scans\n- Wear comfortable two-piece clothing\n- Bring your partner or support person if you'd like\n\n**Safety:**\nUltrasound uses sound waves, not radiation. It is considered safe when used for medical purposes.",
+      "funFact": "Your baby may react to the ultrasound probe—some babies wave or turn away when they feel the pressure!",
+      "quiz": [
+        {
+          "question": "What is the main purpose of a dating scan?",
+          "options": ["Check baby's gender", "Confirm due date and heartbeat", "Measure amniotic fluid", "Check placenta only"],
+          "correctAnswerIndex": 1,
+          "explanation": "Dating scans confirm your due date and that the baby's heart is beating."
+        },
+        {
+          "question": "Are ultrasound scans safe during pregnancy?",
+          "options": ["No, they use radiation", "Yes, they use sound waves", "Only in third trimester", "Only if prescribed"],
+          "correctAnswerIndex": 1,
+          "explanation": "Ultrasound uses sound waves, not radiation, and is considered safe for medical use."
+        }
+      ]
+    },
+    {
+      "id": "sex_positions_trimester",
+      "title": "Comfort and Intimacy by Trimester",
+      "category": "Intimacy",
+      "iconName": "favorite",
+      "estimatedReadTime": 5,
+      "content": "Many couples have questions about intimacy during pregnancy. In most low-risk pregnancies, sex is safe throughout.\n\n**First Trimester:**\n- You may feel tired or nauseous; communication is key\n- Any position that feels comfortable is fine\n- Side-lying can reduce pressure\n\n**Second Trimester:**\n- Energy often returns; this can be an easier time\n- Avoid lying flat on your back for long (can reduce blood flow)\n- Spooning, side-lying, or being on top often work well\n\n**Third Trimester:**\n- A growing belly may require creativity\n- Side-lying, from behind, or other positions that avoid belly pressure\n- Take it slow and stop if there is discomfort\n\n**When to Avoid or Pause:**\n- If your provider has advised pelvic rest\n- Risk of preterm labor or placenta issues\n- Ruptured membranes or bleeding\n- When it doesn't feel right for you\n\n**Remember:**\nIt's always okay to decline or pause. Your comfort and safety come first.",
+      "funFact": "Orgasms can cause mild, harmless Braxton Hicks contractions. They usually ease quickly.",
+      "quiz": [
+        {
+          "question": "In the second trimester, why avoid lying on your back for long?",
+          "options": ["It causes labor", "It can reduce blood flow", "Baby doesn't like it", "It is always unsafe"],
+          "correctAnswerIndex": 1,
+          "explanation": "Lying flat on your back can compress blood vessels and reduce blood flow; side-lying is often better."
+        },
+        {
+          "question": "When should you avoid or pause sex?",
+          "options": ["Only in first trimester", "If your provider advised pelvic rest", "Only after 36 weeks", "Only if you have nausea"],
+          "correctAnswerIndex": 1,
+          "explanation": "If your provider has advised pelvic rest or you have certain risks, follow their guidance."
+        }
+      ]
+    },
+    {
+      "id": "medications",
+      "title": "Medications During Pregnancy",
+      "category": "Medications",
+      "iconName": "medical_services",
+      "estimatedReadTime": 8,
+      "content": "Not all medications are off-limits during pregnancy, but you should always check with your doctor or pharmacist first.\n\n**General Rules:**\n- Do not stop prescription medicines without talking to your provider\n- Avoid over-the-counter (OTC) drugs unless your provider says it's OK\n- Some conditions (e.g. asthma, diabetes, mental health) need continued treatment\n- Acetaminophen (paracetamol) is often considered the first-choice pain reliever; ibuprofen and aspirin are usually avoided especially in later pregnancy\n\n**Common OTC:**\n- **Pain/fever:** Acetaminophen – usually OK in recommended doses; ask your provider\n- **Allergies:** Some antihistamines are considered safe; ask which\n- **Heartburn:** Antacids are often used; your provider can recommend\n- **Constipation:** Fiber, fluids, and some laxatives may be OK; check first\n\n**Always Avoid (unless prescribed):**\n- Ibuprofen, aspirin (especially in third trimester)\n- Herbal or “natural” remedies without checking\n- Any medication not approved by your healthcare provider\n\n**Take a List:**\nBring a list of all medicines and supplements to every ANC visit.",
+      "funFact": "Your body handles medicines differently in pregnancy—dosages that were fine before may need to be adjusted.",
+      "quiz": [
+        {
+          "question": "What should you do before taking any OTC medicine in pregnancy?",
+          "options": ["Take half the dose", "Ask your doctor or pharmacist", "Avoid all OTC", "Only take if in pain"],
+          "correctAnswerIndex": 1,
+          "explanation": "Always check with your provider or pharmacist before taking any over-the-counter medicine."
+        },
+        {
+          "question": "Which pain reliever is often considered the first choice in pregnancy?",
+          "options": ["Ibuprofen", "Aspirin", "Acetaminophen (paracetamol)", "Naproxen"],
+          "correctAnswerIndex": 2,
+          "explanation": "Acetaminophen (paracetamol) is often considered the first-choice pain reliever when used in recommended doses; others are usually avoided."
+        }
+      ]
+    },
+    {
+      "id": "pmtct",
+      "title": "PMTCT: Preventing Mother-to-Child Transmission",
+      "category": "PMTCT",
+      "iconName": "health_and_safety",
+      "estimatedReadTime": 7,
+      "content": "PMTCT (Prevention of Mother-to-Child Transmission) programs help protect babies from HIV when the mother is living with HIV.\n\n**How It Works:**\n- **Antenatal:** Testing, counselling, and ARV (antiretroviral) medicine for the mother\n- **During delivery:** Safe delivery practices and ARVs as advised\n- **After birth:** ARV medicine for the baby and safe feeding (e.g. exclusive breastfeeding with maternal ARVs, or replacement feeding when recommended and feasible)\n\n**Key Steps:**\n1. Get tested for HIV early in pregnancy (and partner if possible)\n2. If positive, start ARVs as soon as possible and take them as prescribed\n3. Attend all ANC visits and follow your healthcare provider's plan\n4. Plan for safe delivery at a facility\n5. Follow the recommended feeding and baby ARV plan\n\n**Important:**\n- With proper care and treatment, the risk of passing HIV to the baby can be very low\n- Confidentiality and support are part of PMTCT services\n- It is never too late to start; even starting late in pregnancy or at delivery helps\n\n**Support:**\nAsk your ANC provider about PMTCT services, support groups, and any concerns.",
+      "funFact": "With consistent treatment and care, many babies born to mothers with HIV can grow up HIV-free.",
+      "quiz": [
+        {
+          "question": "When should HIV testing ideally happen in pregnancy?",
+          "options": ["Only at delivery", "Early in pregnancy", "Only if you have symptoms", "After the baby is born"],
+          "correctAnswerIndex": 1,
+          "explanation": "Early testing allows timely treatment and care to protect both mother and baby."
+        },
+        {
+          "question": "With proper PMTCT care, the risk of passing HIV to the baby can be:",
+          "options": ["Always high", "Unchanged", "Very low", "Zero in all cases"],
+          "correctAnswerIndex": 2,
+          "explanation": "With proper ARVs and care, the risk can be greatly reduced; outcomes are best when the full PMTCT plan is followed."
+        }
+      ]
+    }
+  ],
+  "myths": [
+    {
+      "id": "myth_1",
+      "myth": "You're eating for two, so eat twice as much!",
+      "truth": "You only need about 300-500 extra calories per day in the second and third trimesters. Quality matters more than quantity!",
+      "category": "Nutrition"
+    },
+    {
+      "id": "myth_2",
+      "myth": "If you have heartburn, your baby will have lots of hair.",
+      "truth": "While there's a slight correlation, heartburn is mainly caused by hormones relaxing the valve between your stomach and esophagus.",
+      "category": "Old Wives' Tales"
+    },
+    {
+      "id": "myth_3",
+      "myth": "You can't exercise during pregnancy.",
+      "truth": "Regular moderate exercise is safe and beneficial for most pregnancies. Always consult your healthcare provider first.",
+      "category": "Exercise"
+    },
+    {
+      "id": "myth_4",
+      "myth": "The shape of your belly tells baby's gender.",
+      "truth": "Belly shape is determined by your body type, muscle tone, and baby's position - not gender!",
+      "category": "Old Wives' Tales"
+    },
+    {
+      "id": "myth_5",
+      "myth": "You can't take any medication during pregnancy.",
+      "truth": "Some medications are safe during pregnancy. Always consult your doctor before taking any medication, but don't avoid necessary treatment.",
+      "category": "Medications"
+    }
+  ]
+}

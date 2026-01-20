@@ -1,0 +1,68 @@
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║               MOMMITY APP - QUICK START                  ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+
+🎉 Thank you for using Mommity!
+
+⚡ FASTEST WAY TO RUN:
+
+1. Open Terminal/Command Prompt
+
+2. Navigate to this folder:
+   cd path/to/mommity_app
+
+3. Install dependencies:
+   flutter pub get
+
+4. Run the app:
+   flutter run
+
+📱 TEST CREDENTIALS:
+   Phone: 677777777
+   Password: password123
+
+🚀 GUEST MODE:
+   Click "Continue in Preview Mode" at login
+
+📚 MORE HELP:
+   - Read README.md for overview
+   - Read SETUP_GUIDE.md for detailed instructions
+   - Read PROJECT_SUMMARY.md for what's included
+
+✨ SCREENS INCLUDED:
+   ✓ Splash & Welcome
+   ✓ Login & Onboarding
+   ✓ Home Dashboard
+   ✓ Learning Library
+   ✓ Danger Sign Checker
+   ✓ Birth Preparedness Checklist
+   ✓ Community Forum
+   ✓ Calendar & Settings
+
+💡 CUSTOMIZATION:
+   - Colors: lib/config/theme/app_theme.dart
+   - Content: assets/data/*.json
+   - Test Login: lib/config/constants/app_constants.dart
+
+🐛 ISSUES?
+   Run: flutter doctor
+   Clean: flutter clean && flutter pub get
+
+📖 ARCHITECTURE:
+   - Clean Architecture (domain/data/presentation)
+   - Riverpod for state management
+   - Go Router for navigation
+   - Ready for Laravel backend
+
+🎨 FEATURES:
+   ✓ Beautiful Material Design 3 UI
+   ✓ Guest mode (works without login)
+   ✓ Offline-first with local data
+   ✓ Interactive quizzes
+   ✓ Progress tracking
+   ✓ Notification framework
+
+Happy Building! 🚀
+
